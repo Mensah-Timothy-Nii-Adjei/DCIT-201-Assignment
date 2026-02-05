@@ -1,0 +1,22 @@
+// First one
+
+public class Class_Average {
+    public double calculateClassAverage(double score1, double score2) {
+        return (score1 + score2) / 2;
+    }
+
+    // Second one
+
+    public double calculateClassAverage(double score__1, double score__2, double score__3) {
+        return (score__1 + score__2 + score__3) / 3;
+    }
+
+    // Third one
+    public double calculateClassAverage(double[] scores) {
+        double sum = 0;
+        for (double s : scores) {
+            sum += s;
+        }
+        return sum / scores.length;
+    }
+}
